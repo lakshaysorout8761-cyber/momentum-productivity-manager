@@ -1,0 +1,1376 @@
+{
+  "schema_version": 1,
+  "meta": {
+    "updated_at": "2026-12-03T10:53:39",
+    "task_count": 78
+  },
+  "tasks": [
+    {
+      "id": "TSK-0001",
+      "title": "Prepare for operating systems quiz",
+      "description": "",
+      "category": "Study",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-11-09T18:45:00",
+      "due_date": "2026-11-22",
+      "completed_at": "2026-11-27T21:45:00",
+      "estimated_minutes": 30,
+      "actual_minutes": 40,
+      "tags": [
+        "exam",
+        "college"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0002",
+      "title": "Write journal entry",
+      "description": "",
+      "category": "Personal",
+      "priority": 3,
+      "status": "cancelled",
+      "created_at": "2026-11-07T20:30:00",
+      "due_date": "2026-11-17",
+      "completed_at": "",
+      "estimated_minutes": 60,
+      "actual_minutes": 0,
+      "tags": [
+        "weekend"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0003",
+      "title": "Collect courier from post office",
+      "description": "Batch this with other trips outside to save time.",
+      "category": "Errands",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-11-23T14:00:00",
+      "due_date": "2026-11-25",
+      "completed_at": "2026-11-24T18:00:00",
+      "estimated_minutes": 45,
+      "actual_minutes": 55,
+      "tags": [
+        "outside"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0004",
+      "title": "Buy groceries for the week",
+      "description": "Batch this with other trips outside to save time.",
+      "category": "Errands",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-11-22T15:45:00",
+      "due_date": "2026-12-03",
+      "completed_at": "2026-11-27T19:45:00",
+      "estimated_minutes": 120,
+      "actual_minutes": 95,
+      "tags": [
+        "admin"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0005",
+      "title": "Pair on the payment gateway bug",
+      "description": "",
+      "category": "Work",
+      "priority": 1,
+      "status": "completed",
+      "created_at": "2026-11-04T08:15:00",
+      "due_date": "2026-11-16",
+      "completed_at": "2026-11-11T09:15:00",
+      "estimated_minutes": 30,
+      "actual_minutes": 26,
+      "tags": [
+        "sprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0006",
+      "title": "Prepare client status deck",
+      "description": "Keep the team updated once this is done.",
+      "category": "Work",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-10-27T11:15:00",
+      "due_date": "2026-10-31",
+      "completed_at": "2026-11-04T14:15:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 200,
+      "tags": [
+        "sprint",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0007",
+      "title": "Deploy release 2.4 to staging",
+      "description": "Keep the team updated once this is done.",
+      "category": "Work",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-11T14:30:00",
+      "due_date": "2026-10-20",
+      "completed_at": "2026-10-15T15:30:00",
+      "estimated_minutes": 30,
+      "actual_minutes": 36,
+      "tags": [
+        "sprint",
+        "office"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0008",
+      "title": "File GST documents",
+      "description": "Check the receipt and update the tracker afterwards.",
+      "category": "Finance",
+      "priority": 3,
+      "status": "in_progress",
+      "created_at": "2026-11-25T08:00:00",
+      "due_date": "2026-12-04",
+      "completed_at": "",
+      "estimated_minutes": 180,
+      "actual_minutes": 0,
+      "tags": [
+        "bills"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0009",
+      "title": "Group study for discrete maths",
+      "description": "Work through the material and write a one-page summary.",
+      "category": "Study",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-10-25T18:15:00",
+      "due_date": "2026-10-28",
+      "completed_at": "2026-10-26T19:15:00",
+      "estimated_minutes": 120,
+      "actual_minutes": 130,
+      "tags": [
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0010",
+      "title": "Plan next sprint backlog",
+      "description": "",
+      "category": "Work",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-11-23T18:00:00",
+      "due_date": "2026-12-07",
+      "completed_at": "2026-11-27T23:00:00",
+      "estimated_minutes": 45,
+      "actual_minutes": 43,
+      "tags": [
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0011",
+      "title": "Evening walk after dinner",
+      "description": "",
+      "category": "Health",
+      "priority": 1,
+      "status": "in_progress",
+      "created_at": "2026-11-23T13:15:00",
+      "due_date": "2026-11-29",
+      "completed_at": "",
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "routine",
+        "self-care"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0012",
+      "title": "Practice SQL joins on sample data",
+      "description": "",
+      "category": "Study",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-11-14T08:30:00",
+      "due_date": "2026-11-17",
+      "completed_at": "2026-11-14T12:30:00",
+      "estimated_minutes": 20,
+      "actual_minutes": 20,
+      "tags": [
+        "notes",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0013",
+      "title": "Refill gas cylinder",
+      "description": "",
+      "category": "Errands",
+      "priority": 5,
+      "status": "completed",
+      "created_at": "2026-10-17T09:30:00",
+      "due_date": "2026-10-27",
+      "completed_at": "2026-10-23T10:30:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 216,
+      "tags": [
+        "quick",
+        "admin"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0014",
+      "title": "Complete Coursera week 2",
+      "description": "",
+      "category": "Learning",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-11-08T12:00:00",
+      "due_date": "2026-11-14",
+      "completed_at": "2026-11-08T13:00:00",
+      "estimated_minutes": 60,
+      "actual_minutes": 67,
+      "tags": [
+        "practice"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0015",
+      "title": "Draft compiler design lab record",
+      "description": "Work through the material and write a one-page summary.",
+      "category": "Study",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-27T13:30:00",
+      "due_date": "2026-10-29",
+      "completed_at": "2026-11-04T15:30:00",
+      "estimated_minutes": 60,
+      "actual_minutes": 69,
+      "tags": [
+        "notes",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0016",
+      "title": "Clean up old feature flags",
+      "description": "Keep the team updated once this is done.",
+      "category": "Work",
+      "priority": 4,
+      "status": "todo",
+      "created_at": "2026-11-27T16:00:00",
+      "due_date": "2026-12-09",
+      "completed_at": "",
+      "estimated_minutes": 90,
+      "actual_minutes": 0,
+      "tags": [
+        "sprint",
+        "office"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0017",
+      "title": "Buy birthday gift for Riya",
+      "description": "",
+      "category": "Personal",
+      "priority": 2,
+      "status": "completed",
+      "created_at": "2026-10-26T15:45:00",
+      "due_date": "2026-11-01",
+      "completed_at": "2026-11-01T20:45:00",
+      "estimated_minutes": 45,
+      "actual_minutes": 52,
+      "tags": [
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0018",
+      "title": "Return faulty charger",
+      "description": "Batch this with other trips outside to save time.",
+      "category": "Errands",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-13T13:00:00",
+      "due_date": "2026-10-25",
+      "completed_at": "2026-10-21T15:00:00",
+      "estimated_minutes": 15,
+      "actual_minutes": 13,
+      "tags": [
+        "quick"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0019",
+      "title": "Update sprint board and tickets",
+      "description": "Keep the team updated once this is done.",
+      "category": "Work",
+      "priority": 3,
+      "status": "in_progress",
+      "created_at": "2026-11-20T19:30:00",
+      "due_date": "2026-12-04",
+      "completed_at": "",
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "sprint",
+        "office"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0020",
+      "title": "Prepare viva questions for DBMS",
+      "description": "",
+      "category": "Study",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-31T16:45:00",
+      "due_date": "2026-11-14",
+      "completed_at": "2026-11-14T17:45:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 260,
+      "tags": [
+        "college"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0021",
+      "title": "Revise Python file handling notes",
+      "description": "Work through the material and write a one-page summary.",
+      "category": "Study",
+      "priority": 2,
+      "status": "in_progress",
+      "created_at": "2026-11-10T14:00:00",
+      "due_date": "2026-11-22",
+      "completed_at": "",
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "exam",
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0022",
+      "title": "Try a Kaggle starter notebook",
+      "description": "Take notes and try the examples in a scratch file.",
+      "category": "Learning",
+      "priority": 3,
+      "status": "todo",
+      "created_at": "2026-12-02T16:15:00",
+      "due_date": "2026-12-15",
+      "completed_at": "",
+      "estimated_minutes": 120,
+      "actual_minutes": 0,
+      "tags": [
+        "course"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0023",
+      "title": "Submit software engineering journal",
+      "description": "Work through the material and write a one-page summary.",
+      "category": "Study",
+      "priority": 2,
+      "status": "cancelled",
+      "created_at": "2026-11-16T20:15:00",
+      "due_date": "2026-11-26",
+      "completed_at": "",
+      "estimated_minutes": 20,
+      "actual_minutes": 0,
+      "tags": [
+        "notes",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0024",
+      "title": "Call family in the evening",
+      "description": "",
+      "category": "Personal",
+      "priority": 3,
+      "status": "todo",
+      "created_at": "2026-11-11T20:15:00",
+      "due_date": "2026-11-15",
+      "completed_at": "",
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "family",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0025",
+      "title": "Renew domain subscription",
+      "description": "",
+      "category": "Finance",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-13T18:00:00",
+      "due_date": "2026-10-24",
+      "completed_at": "2026-10-18T23:00:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 169,
+      "tags": [
+        "money",
+        "bills"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0026",
+      "title": "Summarise research paper on HCI",
+      "description": "Work through the material and write a one-page summary.",
+      "category": "Study",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-11-28T09:00:00",
+      "due_date": "2026-12-05",
+      "completed_at": "2026-11-30T10:00:00",
+      "estimated_minutes": 20,
+      "actual_minutes": 26,
+      "tags": [
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0027",
+      "title": "Practice 10 SQL problems",
+      "description": "Take notes and try the examples in a scratch file.",
+      "category": "Learning",
+      "priority": 3,
+      "status": "in_progress",
+      "created_at": "2026-11-09T09:45:00",
+      "due_date": "2026-11-15",
+      "completed_at": "",
+      "estimated_minutes": 120,
+      "actual_minutes": 0,
+      "tags": [
+        "course"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0028",
+      "title": "Drop parcel at courier desk",
+      "description": "",
+      "category": "Errands",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-10-25T16:15:00",
+      "due_date": "2026-11-01",
+      "completed_at": "2026-11-01T19:15:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 187,
+      "tags": [
+        "outside",
+        "admin"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0029",
+      "title": "Sync with design on onboarding flow",
+      "description": "Keep the team updated once this is done.",
+      "category": "Work",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-18T11:15:00",
+      "due_date": "2026-10-25",
+      "completed_at": "2026-10-25T13:15:00",
+      "estimated_minutes": 60,
+      "actual_minutes": 83,
+      "tags": [
+        "sprint",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0030",
+      "title": "Reconcile bank statement",
+      "description": "Check the receipt and update the tracker afterwards.",
+      "category": "Finance",
+      "priority": 3,
+      "status": "todo",
+      "created_at": "2026-11-21T14:45:00",
+      "due_date": "2026-11-26",
+      "completed_at": "",
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "money"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0031",
+      "title": "Interview candidate for backend role",
+      "description": "",
+      "category": "Work",
+      "priority": 3,
+      "status": "in_progress",
+      "created_at": "2026-11-22T12:45:00",
+      "due_date": "2026-11-28",
+      "completed_at": "",
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "office",
+        "sprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0032",
+      "title": "Plan weekend trip",
+      "description": "",
+      "category": "Personal",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-11-22T12:30:00",
+      "due_date": "2026-12-03",
+      "completed_at": "2026-12-02T10:40:00",
+      "estimated_minutes": 60,
+      "actual_minutes": 41,
+      "tags": [
+        "home",
+        "family"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0033",
+      "title": "Solve graph theory problem set",
+      "description": "",
+      "category": "Study",
+      "priority": 4,
+      "status": "in_progress",
+      "created_at": "2026-11-12T18:15:00",
+      "due_date": "2026-11-20",
+      "completed_at": "",
+      "estimated_minutes": 45,
+      "actual_minutes": 0,
+      "tags": [
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0034",
+      "title": "Schedule eye test",
+      "description": "Small consistent effort beats one long session.",
+      "category": "Health",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-25T19:30:00",
+      "due_date": "2026-10-29",
+      "completed_at": "2026-10-26T20:30:00",
+      "estimated_minutes": 45,
+      "actual_minutes": 35,
+      "tags": [
+        "routine",
+        "self-care"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0035",
+      "title": "Review monthly budget",
+      "description": "Check the receipt and update the tracker afterwards.",
+      "category": "Finance",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-11T11:45:00",
+      "due_date": "2026-10-21",
+      "completed_at": "2026-10-12T13:45:00",
+      "estimated_minutes": 30,
+      "actual_minutes": 18,
+      "tags": [
+        "bills",
+        "admin"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0036",
+      "title": "Schedule haircut",
+      "description": "",
+      "category": "Personal",
+      "priority": 2,
+      "status": "completed",
+      "created_at": "2026-11-15T15:15:00",
+      "due_date": "2026-11-26",
+      "completed_at": "2026-11-23T17:15:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 215,
+      "tags": [
+        "home",
+        "family"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0037",
+      "title": "Order refill of vitamins",
+      "description": "",
+      "category": "Health",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-11-18T16:15:00",
+      "due_date": "2026-11-27",
+      "completed_at": "2026-11-23T19:15:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 211,
+      "tags": [
+        "routine",
+        "self-care"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0038",
+      "title": "Review data structures flashcards",
+      "description": "Work through the material and write a one-page summary.",
+      "category": "Study",
+      "priority": 2,
+      "status": "completed",
+      "created_at": "2026-10-29T10:00:00",
+      "due_date": "2026-11-07",
+      "completed_at": "2026-11-11T13:00:00",
+      "estimated_minutes": 45,
+      "actual_minutes": 48,
+      "tags": [
+        "college",
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0039",
+      "title": "Update emergency contacts",
+      "description": "",
+      "category": "Personal",
+      "priority": 2,
+      "status": "completed",
+      "created_at": "2026-11-25T19:30:00",
+      "due_date": "2026-12-04",
+      "completed_at": "2026-11-27T00:30:00",
+      "estimated_minutes": 120,
+      "actual_minutes": 136,
+      "tags": [
+        "family",
+        "weekend"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0040",
+      "title": "Refactor report export service",
+      "description": "",
+      "category": "Work",
+      "priority": 4,
+      "status": "in_progress",
+      "created_at": "2026-11-27T20:30:00",
+      "due_date": "2026-12-07",
+      "completed_at": "",
+      "estimated_minutes": 90,
+      "actual_minutes": 0,
+      "tags": [
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0041",
+      "title": "Write API documentation",
+      "description": "",
+      "category": "Work",
+      "priority": 2,
+      "status": "completed",
+      "created_at": "2026-11-14T11:45:00",
+      "due_date": "2026-11-24",
+      "completed_at": "2026-11-16T16:45:00",
+      "estimated_minutes": 90,
+      "actual_minutes": 78,
+      "tags": [
+        "sprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0042",
+      "title": "Watch system design lecture",
+      "description": "Take notes and try the examples in a scratch file.",
+      "category": "Learning",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-19T14:15:00",
+      "due_date": "2026-10-23",
+      "completed_at": "2026-10-29T19:15:00",
+      "estimated_minutes": 120,
+      "actual_minutes": 80,
+      "tags": [
+        "practice"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0043",
+      "title": "Back up laptop photos",
+      "description": "Protect a quiet slot in the evening for this.",
+      "category": "Personal",
+      "priority": 5,
+      "status": "completed",
+      "created_at": "2026-10-18T08:30:00",
+      "due_date": "2026-11-01",
+      "completed_at": "2026-10-23T10:30:00",
+      "estimated_minutes": 30,
+      "actual_minutes": 28,
+      "tags": [
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0044",
+      "title": "Morning run - 5 km",
+      "description": "Small consistent effort beats one long session.",
+      "category": "Health",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-11-18T18:15:00",
+      "due_date": "2026-11-26",
+      "completed_at": "2026-11-26T19:15:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 198,
+      "tags": [
+        "routine"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0045",
+      "title": "Draft the quarterly roadmap summary",
+      "description": "Keep the team updated once this is done.",
+      "category": "Work",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-10-13T14:15:00",
+      "due_date": "2026-10-20",
+      "completed_at": "2026-10-17T17:15:00",
+      "estimated_minutes": 30,
+      "actual_minutes": 32,
+      "tags": [
+        "sprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0046",
+      "title": "Organise wardrobe",
+      "description": "Protect a quiet slot in the evening for this.",
+      "category": "Personal",
+      "priority": 2,
+      "status": "in_progress",
+      "created_at": "2026-11-24T14:45:00",
+      "due_date": "2026-11-29",
+      "completed_at": "",
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "home",
+        "family"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0047",
+      "title": "Follow along matplotlib workshop",
+      "description": "",
+      "category": "Learning",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-11-06T19:15:00",
+      "due_date": "2026-11-12",
+      "completed_at": "2026-11-06T22:15:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 167,
+      "tags": [
+        "python",
+        "practice"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0048",
+      "title": "Read article on prompt design",
+      "description": "Take notes and try the examples in a scratch file.",
+      "category": "Learning",
+      "priority": 2,
+      "status": "todo",
+      "created_at": "2026-11-13T19:15:00",
+      "due_date": "2026-11-16",
+      "completed_at": "",
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "python",
+        "course"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0049",
+      "title": "Plan SIP increase",
+      "description": "",
+      "category": "Finance",
+      "priority": 3,
+      "status": "cancelled",
+      "created_at": "2026-11-12T18:30:00",
+      "due_date": "2026-11-18",
+      "completed_at": "",
+      "estimated_minutes": 45,
+      "actual_minutes": 0,
+      "tags": [
+        "admin",
+        "money"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0050",
+      "title": "Fix leaking kitchen tap",
+      "description": "",
+      "category": "Personal",
+      "priority": 3,
+      "status": "in_progress",
+      "created_at": "2026-11-17T10:00:00",
+      "due_date": "2026-12-01",
+      "completed_at": "",
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "family",
+        "weekend"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0051",
+      "title": "Review pull request for auth module",
+      "description": "Keep the team updated once this is done.",
+      "category": "Work",
+      "priority": 5,
+      "status": "completed",
+      "created_at": "2026-10-16T18:30:00",
+      "due_date": "2026-10-30",
+      "completed_at": "2026-10-28T23:30:00",
+      "estimated_minutes": 30,
+      "actual_minutes": 39,
+      "tags": [
+        "sprint"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0052",
+      "title": "Attempt previous year Python paper",
+      "description": "Work through the material and write a one-page summary.",
+      "category": "Study",
+      "priority": 1,
+      "status": "todo",
+      "created_at": "2026-11-23T08:00:00",
+      "due_date": "2026-12-04",
+      "completed_at": "",
+      "estimated_minutes": 15,
+      "actual_minutes": 0,
+      "tags": [
+        "exam",
+        "college"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0053",
+      "title": "Fix pagination bug in dashboard",
+      "description": "Keep the team updated once this is done.",
+      "category": "Work",
+      "priority": 2,
+      "status": "completed",
+      "created_at": "2026-10-24T15:45:00",
+      "due_date": "2026-11-03",
+      "completed_at": "2026-11-01T18:45:00",
+      "estimated_minutes": 15,
+      "actual_minutes": 9,
+      "tags": [
+        "office",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0054",
+      "title": "Strength training - upper body",
+      "description": "Small consistent effort beats one long session.",
+      "category": "Health",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-11-27T19:00:00",
+      "due_date": "2026-12-11",
+      "completed_at": "2026-12-03T09:30:00",
+      "estimated_minutes": 120,
+      "actual_minutes": 117,
+      "tags": [
+        "self-care",
+        "fitness"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0055",
+      "title": "Prepare healthy lunch boxes",
+      "description": "",
+      "category": "Health",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-11-09T14:00:00",
+      "due_date": "2026-11-18",
+      "completed_at": "2026-11-16T19:00:00",
+      "estimated_minutes": 30,
+      "actual_minutes": 26,
+      "tags": [
+        "fitness",
+        "self-care"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0056",
+      "title": "Return library books",
+      "description": "Batch this with other trips outside to save time.",
+      "category": "Errands",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-11-16T14:00:00",
+      "due_date": "2026-11-26",
+      "completed_at": "2026-11-25T15:00:00",
+      "estimated_minutes": 60,
+      "actual_minutes": 47,
+      "tags": [
+        "outside",
+        "quick"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0057",
+      "title": "Meditation - 10 minutes",
+      "description": "Small consistent effort beats one long session.",
+      "category": "Health",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-27T09:30:00",
+      "due_date": "2026-11-10",
+      "completed_at": "2026-10-28T13:30:00",
+      "estimated_minutes": 30,
+      "actual_minutes": 42,
+      "tags": [
+        "routine"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0058",
+      "title": "Yoga and stretching session",
+      "description": "Small consistent effort beats one long session.",
+      "category": "Health",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-11-29T11:15:00",
+      "due_date": "2026-12-01",
+      "completed_at": "2026-12-01T17:20:00",
+      "estimated_minutes": 30,
+      "actual_minutes": 33,
+      "tags": [
+        "self-care"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0059",
+      "title": "Pay electricity bill",
+      "description": "",
+      "category": "Finance",
+      "priority": 4,
+      "status": "todo",
+      "created_at": "2026-11-12T20:00:00",
+      "due_date": "2026-11-21",
+      "completed_at": "",
+      "estimated_minutes": 90,
+      "actual_minutes": 0,
+      "tags": [
+        "admin",
+        "money"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0060",
+      "title": "Clean study desk",
+      "description": "Protect a quiet slot in the evening for this.",
+      "category": "Personal",
+      "priority": 2,
+      "status": "completed",
+      "created_at": "2026-11-27T11:45:00",
+      "due_date": "2026-11-29",
+      "completed_at": "2026-11-29T12:45:00",
+      "estimated_minutes": 30,
+      "actual_minutes": 31,
+      "tags": [
+        "family"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0061",
+      "title": "Solve dynamic programming exercises",
+      "description": "",
+      "category": "Study",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-11-13T09:15:00",
+      "due_date": "2026-11-23",
+      "completed_at": "2026-11-16T14:15:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 178,
+      "tags": [
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0062",
+      "title": "Read chapter 5 of statistics textbook",
+      "description": "Work through the material and write a one-page summary.",
+      "category": "Study",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-11-03T14:00:00",
+      "due_date": "2026-11-12",
+      "completed_at": "2026-11-08T18:00:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 201,
+      "tags": [
+        "college"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0063",
+      "title": "Complete DBMS assignment 3",
+      "description": "",
+      "category": "Study",
+      "priority": 1,
+      "status": "completed",
+      "created_at": "2026-10-19T18:15:00",
+      "due_date": "2026-10-28",
+      "completed_at": "2026-11-02T23:15:00",
+      "estimated_minutes": 20,
+      "actual_minutes": 23,
+      "tags": [
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0064",
+      "title": "Meal prep for the week",
+      "description": "",
+      "category": "Health",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-16T10:30:00",
+      "due_date": "2026-10-20",
+      "completed_at": "2026-10-19T14:30:00",
+      "estimated_minutes": 60,
+      "actual_minutes": 39,
+      "tags": [
+        "fitness"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0065",
+      "title": "Track sleep for seven days",
+      "description": "Small consistent effort beats one long session.",
+      "category": "Health",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-11-08T16:30:00",
+      "due_date": "2026-11-11",
+      "completed_at": "2026-11-10T21:30:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 164,
+      "tags": [
+        "fitness",
+        "self-care"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0066",
+      "title": "Respond to support escalations",
+      "description": "Keep the team updated once this is done.",
+      "category": "Work",
+      "priority": 5,
+      "status": "completed",
+      "created_at": "2026-11-10T19:00:00",
+      "due_date": "2026-11-12",
+      "completed_at": "2026-11-12T23:00:00",
+      "estimated_minutes": 45,
+      "actual_minutes": 34,
+      "tags": [
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0067",
+      "title": "Submit reimbursement form",
+      "description": "",
+      "category": "Finance",
+      "priority": 2,
+      "status": "todo",
+      "created_at": "2026-11-27T17:45:00",
+      "due_date": "2026-11-30",
+      "completed_at": "",
+      "estimated_minutes": 20,
+      "actual_minutes": 0,
+      "tags": [
+        "bills",
+        "money"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0068",
+      "title": "Write notes on REST APIs",
+      "description": "Take notes and try the examples in a scratch file.",
+      "category": "Learning",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-22T12:15:00",
+      "due_date": "2026-10-30",
+      "completed_at": "2026-11-03T13:15:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 246,
+      "tags": [
+        "practice",
+        "python"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0069",
+      "title": "Renew vehicle insurance",
+      "description": "",
+      "category": "Errands",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-11-01T19:30:00",
+      "due_date": "2026-11-07",
+      "completed_at": "2026-11-09T00:30:00",
+      "estimated_minutes": 60,
+      "actual_minutes": 37,
+      "tags": [
+        "quick",
+        "admin"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0070",
+      "title": "Submit forms at college office",
+      "description": "Batch this with other trips outside to save time.",
+      "category": "Errands",
+      "priority": 2,
+      "status": "completed",
+      "created_at": "2026-11-16T11:30:00",
+      "due_date": "2026-11-29",
+      "completed_at": "2026-11-21T16:30:00",
+      "estimated_minutes": 60,
+      "actual_minutes": 49,
+      "tags": [
+        "outside",
+        "admin"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0071",
+      "title": "Learn git branching basics",
+      "description": "Take notes and try the examples in a scratch file.",
+      "category": "Learning",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-26T16:45:00",
+      "due_date": "2026-11-08",
+      "completed_at": "2026-11-04T18:45:00",
+      "estimated_minutes": 30,
+      "actual_minutes": 37,
+      "tags": [
+        "python",
+        "practice"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0072",
+      "title": "Renew gym membership",
+      "description": "Protect a quiet slot in the evening for this.",
+      "category": "Personal",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-11-02T18:15:00",
+      "due_date": "2026-11-11",
+      "completed_at": "2026-11-11T23:15:00",
+      "estimated_minutes": 60,
+      "actual_minutes": 58,
+      "tags": [
+        "weekend"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0073",
+      "title": "Update expense tracker",
+      "description": "Check the receipt and update the tracker afterwards.",
+      "category": "Finance",
+      "priority": 4,
+      "status": "completed",
+      "created_at": "2026-10-16T18:30:00",
+      "due_date": "2026-10-30",
+      "completed_at": "2026-10-24T22:30:00",
+      "estimated_minutes": 180,
+      "actual_minutes": 219,
+      "tags": [
+        "money",
+        "admin"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0074",
+      "title": "Build a small Flask project",
+      "description": "Take notes and try the examples in a scratch file.",
+      "category": "Learning",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-11-06T20:15:00",
+      "due_date": "2026-11-16",
+      "completed_at": "2026-11-16T00:15:00",
+      "estimated_minutes": 120,
+      "actual_minutes": 79,
+      "tags": [
+        "python"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0075",
+      "title": "Book dentist appointment",
+      "description": "Small consistent effort beats one long session.",
+      "category": "Health",
+      "priority": 5,
+      "status": "completed",
+      "created_at": "2026-11-17T13:00:00",
+      "due_date": "2026-11-27",
+      "completed_at": "2026-11-22T18:00:00",
+      "estimated_minutes": 20,
+      "actual_minutes": 23,
+      "tags": [
+        "fitness"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0076",
+      "title": "Finish pandas tutorial chapter",
+      "description": "",
+      "category": "Learning",
+      "priority": 3,
+      "status": "cancelled",
+      "created_at": "2026-11-12T09:45:00",
+      "due_date": "2026-11-17",
+      "completed_at": "",
+      "estimated_minutes": 45,
+      "actual_minutes": 0,
+      "tags": [
+        "python"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0077",
+      "title": "Collect repaired headphones",
+      "description": "",
+      "category": "Errands",
+      "priority": 2,
+      "status": "todo",
+      "created_at": "2026-11-11T10:45:00",
+      "due_date": "2026-11-23",
+      "completed_at": "",
+      "estimated_minutes": 60,
+      "actual_minutes": 0,
+      "tags": [
+        "outside"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TSK-0078",
+      "title": "Compare health insurance plans",
+      "description": "Check the receipt and update the tracker afterwards.",
+      "category": "Finance",
+      "priority": 3,
+      "status": "completed",
+      "created_at": "2026-10-29T13:15:00",
+      "due_date": "2026-11-01",
+      "completed_at": "2026-11-02T18:15:00",
+      "estimated_minutes": 20,
+      "actual_minutes": 23,
+      "tags": [
+        "money"
+      ],
+      "notes": ""
+    }
+  ]
+}
