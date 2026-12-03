@@ -1,0 +1,18 @@
+
+==========================================================================
+  Option 8 - charts, summary and HTML dashboard
+==========================================================================
+  Generate all charts, the text summary and the HTML dashboard? [Y/n]: y
+
+  GENERATED FILES
+  ----------------------------------------------------------------------
+  chart    reports\figures\weekly_completion_trend.png
+  chart    reports\figures\category_performance.png
+  chart    reports\figures\priority_vs_completion.png
+  chart    reports\figures\weekday_hour_heatmap.png
+  chart    reports\figures\estimate_vs_actual.png
+  chart    reports\figures\status_donut.png
+  summary  reports\summary.txt
+  HTML     reports\dashboard.html
+
+  Open the HTML file in a browser for the full dashboard.

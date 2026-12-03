@@ -1,0 +1,28 @@
+
+==========================================================================
+  Momentum - start screen and main menu
+==========================================================================
+
+  ##   ##  ####  ##   ##  #####  ##   ##  #####  ##   ##
+  ### ### ##  ## ### ###  ##     ###  ##    #    ### ###
+  ## # ## ##  ## ## # ##  ####   ## # ##    #    ## # ##
+  ##   ## ##  ## ##   ##  ##     ##  ###    #    ##   ##
+  ##   ##  ####  ##   ##  #####  ##   ##    #    ##   ##
+
+  Momentum 1.0  -  Plan the work. Track the progress. See the pattern.
+  Store: data\demo\tasks.json
+
+  78 total  |  19 open  |  55 completed  |  4 cancelled  |  13 overdue
+
+  MAIN MENU
+  ------------------------------------------------------------------------
+    1. Add a task
+    2. View tasks and today's focus list
+    3. Edit a task
+    4. Complete a task
+    5. Change task status
+    6. Search / filter / sort
+    7. Delete a task
+    8. Productivity analysis and charts
+    9. Reports and data tools
+    0. Exit

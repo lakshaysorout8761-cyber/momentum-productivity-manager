@@ -1,0 +1,32 @@
+
+==========================================================================
+  Option 1 - add a task, with live validation
+==========================================================================
+  > Menu choice: 1
+
+  Title: Submit capstone progress report
+  Category: Study
+  Priority: 5 - Critical
+  Due date: 2026-12-05
+  Estimated minutes: 90
+  Tags: capstone, report
+  Description: Draft the Phase 1-5 evidence summary for review.
+  [OK] Created TSK-0079.
+
+  ID           TSK-0079                       Priority   5 (Critical)
+  Title        Submit capstone progress report
+  Category     Study                          Status     To Do
+  Created      2026-12-03T11:01:00            Due        2026-12-05 (+2d)
+  Estimate     90 min                         Actual     -
+  Focus        86.0 / 100                     Tags       capstone, report
+  Description  Draft the Phase 1-5 evidence summary for review.
+
+  > Rejected inputs (each rule is enforced, nothing is saved)
+  Title: AI
+  [ERROR] title: must be at least 3 characters long
+  Priority: 9
+  [ERROR] priority: must be between 1 and 5
+  Due date: 2026-02-30
+  [ERROR] due_date: '2026-02-30' is not a valid date, use YYYY-MM-DD
+  Estimated minutes: 600
+  [ERROR] estimated_minutes: must be between 5 and 480 minutes

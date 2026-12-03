@@ -1,0 +1,30 @@
+
+==========================================================================
+  Option 2 - view tasks and today's focus list
+==========================================================================
+  > Menu choice: 2
+  78 total  |  19 open  |  55 completed  |  4 cancelled  |  13 overdue
+
+  FOCUS NOW - top 5 by priority, urgency and effort
+  Rank  ID        Title                                   Score  Due
+  ------------------------------------------------------------------------------
+     1  TSK-0033  Solve graph theory problem set         86.0  2026-11-20 (-13d)
+     2  TSK-0059  Pay electricity bill                   82.0  2026-11-21 (-12d)
+     3  TSK-0024  Call family in the evening             80.0  2026-11-15 (-18d)
+     4  TSK-0030  Reconcile bank statement               80.0  2026-11-26 (-7d)
+     5  TSK-0031  Interview candidate for backend role   80.0  2026-11-28 (-5d)
+
+  OPEN TASKS (19)
+  ID       Title                          Category   Pri Status      Due                   Score
+  ----------------------------------------------------------------------------------------------
+  TSK-0033 Solve graph theory problem set Study        4 In Progress 2026-11-20 (-13d)      86.0
+  TSK-0059 Pay electricity bill           Finance      4 To Do       2026-11-21 (-12d)      82.0
+  TSK-0024 Call family in the evening     Personal     3 To Do       2026-11-15 (-18d)      80.0
+  TSK-0030 Reconcile bank statement       Finance      3 To Do       2026-11-26 (-7d)       80.0
+  TSK-0031 Interview candidate for back.. Work         3 In Progress 2026-11-28 (-5d)       80.0
+  TSK-0050 Fix leaking kitchen tap        Personal     3 In Progress 2026-12-01 (-2d)       80.0
+  TSK-0019 Update sprint board and tick.. Work         3 In Progress 2026-12-04 (+1d)       74.0
+  TSK-0027 Practice 10 SQL problems       Learning     3 In Progress 2026-11-15 (-18d)      72.0
+  TSK-0048 Read article on prompt design  Learning     2 To Do       2026-11-16 (-17d)      70.0
+  TSK-0021 Revise Python file handling .. Study        2 In Progress 2026-11-22 (-11d)      70.0
+  ... 9 more open task(s) hidden for this trace

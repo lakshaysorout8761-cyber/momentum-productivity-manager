@@ -1,0 +1,53 @@
+
+==========================================================================
+  Option 8 - pandas productivity analysis
+==========================================================================
+  > Menu choice: 8
+
+======================================================================
+  MOMENTUM PRODUCTIVITY REPORT
+  Generated 2026-12-03 11:01   |   Store: data/demo/tasks.json
+======================================================================
+
+  OVERVIEW
+  ----------------------------------------------------------------------
+  Total tasks ..............    78      Completion rate .........  70.5%
+  Completed ................    55      On-time completion ......  83.6%
+  Still open ...............    19      Average cycle time ......   6.0 d
+  Cancelled ................     4      Focus time logged .......  80.5 h
+  Overdue ..................    13      Estimate accuracy .......   102%
+
+  PRODUCTIVITY SCORE  [#########################-----]  82.9 / 100
+
+  CATEGORY BREAKDOWN
+  ----------------------------------------------------------------------
+  Category     Total  Done  Open  Late  Focus h   Rate
+  Study           14    10     3     2     16.6    71%
+  Work            14    10     4     1      9.7    71%
+  Health          11    10     1     1     14.8    91%
+  Personal        11     7     3     3      9.3    64%
+  Learning        10     6     3     2     11.3    60%
+  Errands          9     8     1     1     11.7    89%
+  Finance          9     4     4     3      7.2    44%
+
+  INSIGHTS
+  ----------------------------------------------------------------------
+  1. Completion rate is 70.5% (55 of 78 tasks) - healthy.
+  2. Health is your strongest area at 91% completion, while Finance lags at 44% (4 task(s) still open).
+  3. 46 of 55 completed tasks met their deadline (83.6% on time), with an average turnaround of 6.0 days.
+  4. 13 task(s) are overdue. The most urgent is 'Solve graph theory problem set' (priority 4, due 2026-11-20).
+  5. Actual effort averaged 2% above estimates (102% of planned minutes used).
+  6. You complete the most tasks on Mondays around 19:00. Protect that window for deep work.
+  7. 4 high-priority task(s) are still open - clear these before starting anything new.
+  8. You are on a 5-day completion streak. Keep it alive with one small task today.
+
+  NEXT ACTIONS (highest focus score first)
+  ----------------------------------------------------------------------
+  [ 86.0] TSK-0033  Solve graph theory problem set            Study      due 2026-11-20
+  [ 82.0] TSK-0059  Pay electricity bill                      Finance    due 2026-11-21
+  [ 80.0] TSK-0024  Call family in the evening                Personal   due 2026-11-15
+  [ 80.0] TSK-0030  Reconcile bank statement                  Finance    due 2026-11-26
+  [ 80.0] TSK-0031  Interview candidate for backend role      Work       due 2026-11-28
+  [ 80.0] TSK-0050  Fix leaking kitchen tap                   Personal   due 2026-12-01
+
+======================================================================

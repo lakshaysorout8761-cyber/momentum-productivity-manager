@@ -1,0 +1,21 @@
+
+==========================================================================
+  Option 4 - complete a task
+==========================================================================
+  > Menu choice: 4
+  Task ID: TSK-0079
+
+  ID           TSK-0079                       Priority   5 (Critical)
+  Title        Submit capstone progress report
+  Category     Study                          Status     To Do
+  Created      2026-12-03T11:01:00            Due        2026-12-05 (+2d)
+  Estimate     90 min                         Actual     -
+  Focus        86.0 / 100                     Tags       capstone, report
+  Description  Draft the Phase 1-5 evidence summary for review.
+
+  Actual minutes spent: 85
+
+  [OK] Completed TSK-0079.
+  Finished on time; cycle time 0.0 days.
+
+  79 total  |  19 open  |  56 completed  |  4 cancelled  |  13 overdue

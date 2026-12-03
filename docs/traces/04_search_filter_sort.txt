@@ -1,0 +1,31 @@
+
+==========================================================================
+  Option 6 - search, filter and sort
+==========================================================================
+  > Menu choice: 6
+  Text to search: (blank)
+  Status filter: any
+  Category filter: Work
+  Priority filter: (blank)
+  Due within days: (blank)
+  Tag filter: (blank)
+  Sort by: due
+
+  14 MATCHING TASK(S)
+  ------------------------------------------------------------------------
+  ID       Title                          Category   Pri Status      Due                   Score
+  ----------------------------------------------------------------------------------------------
+  TSK-0045 Draft the quarterly roadmap .. Work         4 Completed   2026-10-20                -
+  TSK-0007 Deploy release 2.4 to staging  Work         3 Completed   2026-10-20                -
+  TSK-0029 Sync with design on onboardi.. Work         3 Completed   2026-10-25                -
+  TSK-0051 Review pull request for auth.. Work         5 Completed   2026-10-30                -
+  TSK-0006 Prepare client status deck     Work         4 Completed   2026-10-31                -
+  TSK-0053 Fix pagination bug in dashbo.. Work         2 Completed   2026-11-03                -
+  TSK-0066 Respond to support escalations Work         5 Completed   2026-11-12                -
+  TSK-0005 Pair on the payment gateway .. Work         1 Completed   2026-11-16                -
+  TSK-0041 Write API documentation        Work         2 Completed   2026-11-24                -
+  TSK-0031 Interview candidate for back.. Work         3 In Progress 2026-11-28 (-5d)       80.0
+  TSK-0019 Update sprint board and tick.. Work         3 In Progress 2026-12-04 (+1d)       74.0
+  TSK-0010 Plan next sprint backlog       Work         4 Completed   2026-12-07                -
+  TSK-0040 Refactor report export service Work         4 In Progress 2026-12-07 (+4d)       67.0
+  TSK-0016 Clean up old feature flags     Work         4 To Do       2026-12-09 (+6d)       67.0

@@ -1,0 +1,15 @@
+
+==========================================================================
+  Option 9 - CSV export for spreadsheets
+==========================================================================
+  > Menu choice: 9
+  > Menu choice: 1
+  Export path: data\demo\exports\tasks_sample_export.csv
+
+  [OK] Exported 78 task(s) to data\demo\exports\tasks_sample_export.csv.
+
+  First rows of the exported file:
+  id,title,description,category,priority,status,created_at,due_date,completed_at,estimated_minutes,actual_minutes,tags,notes
+  TSK-0001,Prepare for operating systems quiz,,Study,3,completed,2026-11-09T18:45:00,2026-11-22,2026-11-27T21:45:00,30,40,exam; college,
+  TSK-0002,Write journal entry,,Personal,3,cancelled,2026-11-07T20:30:00,2026-11-17,,60,0,weekend,
+  TSK-0003,Collect courier from post office,Batch this with other trips outside to save time.,Errands,4,completed,2026-11-23T14:00:00,2026-11-25,2026-11-24T18:00:00,45,55,outside,

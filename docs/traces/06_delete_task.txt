@@ -1,0 +1,21 @@
+
+==========================================================================
+  Option 7 - delete with confirmation
+==========================================================================
+  > Menu choice: 7
+  Task ID: TSK-0079
+
+  ID           TSK-0079                       Priority   5 (Critical)
+  Title        Submit capstone progress report
+  Category     Study                          Status     Completed
+  Created      2026-12-03T11:01:00            Due        2026-12-05
+  Estimate     90 min                         Actual     85 min
+  Focus        -                              Tags       capstone, report
+  Description  Draft the Phase 1-5 evidence summary for review.
+  Completed    2026-12-03T11:01:00            Cycle      0.0 d (on time)
+
+  Permanently delete TSK-0079? [y/N]: y
+
+  [OK] Deleted TSK-0079 'Submit capstone progress report'.
+
+  78 total  |  19 open  |  55 completed  |  4 cancelled  |  13 overdue
