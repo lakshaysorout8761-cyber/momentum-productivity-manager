@@ -10,6 +10,9 @@ It was built as the capstone project for the Python subject and covers all five
 phases: design, implementation and file storage, analysis and visualisation,
 testing and exception handling, and final documentation.
 
+**Submission PDF:** [`docs/Momentum_Capstone_Report.pdf`](docs/Momentum_Capstone_Report.pdf)
+- 19 pages, plain black-and-white layout with colour only inside the charts.
+
 ---
 
 ## Table of contents
@@ -105,6 +108,7 @@ load the sample dataset at any time.
 | `python main.py report` | Rebuild `summary.txt`, the HTML dashboard and all six charts from current data |
 | `python main.py --no-color` | Disable ANSI colours (used for clean screenshots) |
 | `python main.py --data-dir PATH` | Use a different data folder |
+| `python scripts/build_report_pdf.py` | Rebuild the submission PDF from the current charts |
 | `python -m pytest -v` | Run the automated test suite |
 
 ---
@@ -171,10 +175,12 @@ momentum-productivity-manager/
 ├── docs/
 │   ├── REPORT.md               # short capstone report (Phases 1-5)
 │   ├── TEST_PLAN.md            # test case catalogue and results
+│   ├── Momentum_Capstone_Report.pdf   # printable submission PDF
 │   ├── screenshots/            # rendered captures of real output
 │   └── traces/                 # raw captured console output
 ├── tests/                      # 156 automated tests
 ├── scripts/render_screenshots.py
+├── scripts/build_report_pdf.py
 ├── requirements.txt
 └── README.md
 ```

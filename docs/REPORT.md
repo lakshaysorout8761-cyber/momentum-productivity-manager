@@ -586,12 +586,18 @@ mismatch between screenshots and real output.
 | File | Purpose |
 |---|---|
 | `README.md` | Setup, usage, architecture, results, phase map |
+| `docs/Momentum_Capstone_Report.pdf` | Printable submission PDF (plain layout, colour charts only) |
 | `docs/REPORT.md` | This report |
 | `docs/TEST_PLAN.md` | Test catalogue mapped to the required categories |
 | `docs/traces/` | Raw console output from real runs |
 | `docs/screenshots/` | Rendered captures of those traces |
 | `reports/summary.txt` | Text dashboard |
 | `reports/dashboard.html` | Self-contained visual dashboard |
+
+`scripts/build_report_pdf.py` builds the printable submission PDF with a small
+layout engine of its own, so the document is reproducible from the repository.
+Pages are monochrome, with thin rules for tables and no coloured panels; colour
+appears only inside the six charts, which are embedded as images.
 
 ---
 
