@@ -1,0 +1,23 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local runtime data (the sample dataset IS tracked, live edits are not)
+data/demo/
+data/exports/
+data/backups/
+logs/*.log
+logs/*.log.*
+
+# Local run logs from maintenance commands
+*.log
+!logs/.gitkeep
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
